@@ -2,8 +2,6 @@
 
 A Power BI dashboard comparing Singapore Changi Airport and Hong Kong International Airport before, during and after COVID-19.
 
-![Dashboard](dashboard.png)
-
 ## Key findings
 
 | 2019–2025 total | Changi | Hong Kong |
